@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Do'kon - DummyJSON & Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen">
+
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <h1 class="text-2xl font-bold text-indigo-600">🛍️ Mini Do'kon</h1>
+      
+      <!-- Qidiruv input -->
+      <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Mahsulot qidirish..." 
+        class="w-full sm:w-72 px-4 py-2 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
+      >
+    </div>
+  </header>
+
+  <!-- Asosiy qism -->
+  <main class="max-w-7xl mx-auto px-6 py-8">
+    <div id="container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+      <p class="col-span-full text-center text-slate-500 text-lg">Mahsulotlar yuklanmoqda...</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
